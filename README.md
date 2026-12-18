@@ -64,8 +64,7 @@ and small tools that make everyday life a bit easier.
 
 ## Currently
 
-- 🧠 Building AI agent workflows and my own small tools (a desktop widget, a prayer times app, a notes system)
-- 🔐 Learning post-quantum cryptography
+- 💼 At work: a digital credential platform, RAG chatbots and OCR
 
 ## Contributions
 
