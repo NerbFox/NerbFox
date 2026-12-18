@@ -1,115 +1,82 @@
-<!--
-**NerbFox/NerbFox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Nigel+Sahl+%F0%9F%91%8B;Software+and+AI+Engineer;Health+AI+%7C+Web+%7C+Security" alt="Hi, I'm Nigel Sahl. Software and AI Engineer." />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software engineer from Indonesia. I build web and mobile apps, machine learning systems,<br/>
+and small tools that make everyday life a bit easier.
 
-# Hi there! <img src="res/wave.gif" width="25px">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nigel-sahl/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nigel_sahl/)
 
-My name is Nigel Sahl and I'm currently an undergraduate informatics engineering student at Bandung Institute of Technology. My fields of interest are software engineering, artificial intelligence, and machine learning. You can find me on 
+</div>
 
-[![LinkedIn][1.1]][1]
-[![Instagram][2.1]][2]
+## About me
 
-## 💻 Tools & Technologies
+- 🎓 Informatics Engineering, Institut Teknologi Bandung (2021 to 2025)
+- 💼 Software engineer since 2024: web platforms, digital identity apps and RAG chatbots
+- 🔬 Research: atrial fibrillation detection from wearable PPG signals, accepted at IEEE ICM 2026
+- 🤖 Interested in AI and machine learning, health tech, cryptography and security
+- ⚡ Fun facts: ex ABU Robocon control team, physics competition winner, fast typist, and lately reading about quantum physics
 
-### I'm capable of using this
+## Tech stack
 
-#### Programming Languages
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
-![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,ts,js,go,java,kotlin,c,cpp,cs,php,html,css,bash&perline=13" alt="Python, TypeScript, JavaScript, Go, Java, Kotlin, C, C++, C#, PHP, HTML, CSS, Bash" />
 
-#### Web Framework
+**Web and mobile**
 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![React.js](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,fastapi,astro,tailwind,vite,prisma,tauri&perline=13" alt="Next.js, React and React Native, Node.js, Express, FastAPI, Astro, Tailwind CSS, Vite, Prisma, Tauri" />
 
-#### App Framework
+**AI, ML and data**
 
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&perline=13" alt="TensorFlow, scikit-learn, OpenCV" />
+&nbsp;
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-#### Database
+**Databases, DevOps and tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,githubactions,git,linux,vercel,figma&perline=13" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, GitHub Actions, Git, Linux, Vercel, Figma" />
+&nbsp;
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
 
-#### Data Science and Machine Learning
+**Hardware and robotics**
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![seaborn](https://img.shields.io/badge/seaborn-%230B3E61.svg?style=for-the-badge&logo=seaborn&logoColor=white)
-![matplotlib](https://img.shields.io/badge/matplotlib-%23E97627.svg?style=for-the-badge&logo=matplotlib&logoColor=white)
-![imbalance-learn](https://img.shields.io/badge/imbalance--learn-%23F4A506.svg?style=for-the-badge&logo=imbalance-learn&logoColor=white)
+<img src="https://skillicons.dev/icons?i=arduino&perline=13" alt="Arduino" />
+&nbsp;
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
 
-#### Tools
+## Featured work
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
+| Project | What it is |
+|---|---|
+| [**LZW Nerb**](https://github.com/NerbFox/LZW_Nerb) · [live](https://lzw-nerb.vercel.app) | LZW compression, step by step. Compress and decompress text or files and watch the dictionary grow. Runs fully in the browser |
+| [**AF detection from wearable PPG**](https://scholar.itb.ac.id/thesis/deteksi-atrial-fibrillation-berbasis-sinyal-photop_100749) | My thesis on detecting atrial fibrillation from smartwatch-style PPG signals with signal quality checks. Paper accepted at IEEE ICM 2026 |
+| [**IR System**](https://github.com/NerbFox/IR-System) | Information retrieval system with BERT embeddings |
+| [**Maze Treasure Hunt**](https://github.com/NerbFox/Tubes2_Voyager) | Maze solver with BFS and DFS, desktop app in C# |
+| [**Data Visualization**](https://github.com/NerbFox/Data-Visualization) | Interactive data visualization web app with Streamlit |
 
-## 📈 Stats
-<p align="center">
-    <a href="https://github.com/NerbFox/NerbFox">
-        <img src="https://github-profile-trophy.vercel.app/?username=NerbFox&column=-1&theme=dracula" />
-    </a>
-    <a href="https://github.com/NerbFox/NerbFox">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NerbFox&show_icons=true&count_private=true&include_all_commits=true&layout=compact&langs_count=8&theme=dracula" />
-    </a>
-    <!-- <a href="https://github.com/NerbFox/NerbFox">
-        <img src="https://github-readme-stats.vercel.app/api?username=NerbFox&show_icons=true&count_private=true&theme=dracula" />
-    </a> -->
-</p>
+## Currently
 
+- 🧠 Building AI agent workflows and my own small tools (a desktop widget, a prayer times app, a notes system)
+- 🔐 Learning post-quantum cryptography
 
-<!-- [1.1]: res/linkedin.png -->
-[1.1]: https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
+## Contributions
 
-[1]: https://www.linkedin.com/in/nigel-sahl-26521a214/
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NerbFox/NerbFox/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NerbFox/NerbFox/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/NerbFox/NerbFox/output/github-snake.svg" />
+</picture>
 
-[2.1]: https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white
+<div align="center">
 
-[2]: https://www.instagram.com/nigel_sahl/
+<sub>Thanks for stopping by. Feel free to reach out on LinkedIn.</sub>
 
+</div>
