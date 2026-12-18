@@ -30,7 +30,7 @@ and small tools that make everyday life a bit easier.
 
 **AI, ML and data**
 
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&perline=13" alt="TensorFlow, scikit-learn, OpenCV" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv&perline=13" alt="TensorFlow, PyTorch, scikit-learn, OpenCV" />
 
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" height="28" />
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" height="28" />
