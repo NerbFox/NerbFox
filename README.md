@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Nigel+Sahl+%F0%9F%91%8B;Software+and+AI+Engineer;Health+AI+%7C+Web+%7C+Security" alt="Hi, I'm Nigel Sahl. Software and AI Engineer." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2F81F7&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Nigel+Sahl;Software+and+AI+Engineer;Health+AI+%7C+Web+%7C+Security" alt="Hi, I'm Nigel Sahl. Software and AI Engineer." />
 
 Software engineer from Indonesia. I build web and mobile apps, machine learning systems,<br/>
 and small tools that make everyday life a bit easier.
@@ -12,11 +12,11 @@ and small tools that make everyday life a bit easier.
 
 ## About me
 
-- 🎓 Informatics Engineering, Institut Teknologi Bandung (2021 to 2025)
-- 💼 Software engineer since 2024: web platforms, digital identity apps and RAG chatbots
-- 🔬 Research: atrial fibrillation detection from wearable PPG signals, accepted at IEEE ICM 2026
-- 🤖 Interested in AI and machine learning, health tech, cryptography and security
-- ⚡ Fun facts: ex ABU Robocon control team, physics competition winner, fast typist, and lately reading about quantum physics
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%238b949e" width="16" height="16" alt="" /> &nbsp;Informatics Engineering, Institut Teknologi Bandung (2021 to 2025)
+- <img src="https://api.iconify.design/lucide/briefcase.svg?color=%238b949e" width="16" height="16" alt="" /> &nbsp;Software engineer since 2024: web platforms, digital identity apps and RAG chatbots
+- <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%238b949e" width="16" height="16" alt="" /> &nbsp;Research: atrial fibrillation detection from wearable PPG signals, accepted at IEEE ICM 2026
+- <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%238b949e" width="16" height="16" alt="" /> &nbsp;Interested in AI and machine learning, health tech, cryptography and security
+- <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238b949e" width="16" height="16" alt="" /> &nbsp;Fun facts: ex ABU Robocon control team, physics competition winner, fast typist, and lately reading about quantum physics
 
 ## Tech stack
 
@@ -64,7 +64,7 @@ and small tools that make everyday life a bit easier.
 
 ## Currently
 
-- 💼 At work: a digital credential platform, RAG chatbots and OCR
+- <img src="https://api.iconify.design/lucide/code-xml.svg?color=%238b949e" width="16" height="16" alt="" /> &nbsp;At work: a digital credential platform, RAG chatbots and OCR
 
 ## Contributions
 
